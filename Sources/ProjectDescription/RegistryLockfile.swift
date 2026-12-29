@@ -1,6 +1,6 @@
 import Foundation
 
-public struct RegistryLockflie: Codable, Equatable {
+public struct RegistryLockfile: Codable, Equatable {
     public typealias Lockfile = [String: SourceData]
 
     public struct PackageData: Codable, Equatable {
