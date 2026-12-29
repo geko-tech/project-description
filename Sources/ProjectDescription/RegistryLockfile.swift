@@ -17,8 +17,10 @@ public struct RegistryLockfile: Codable, Equatable {
     @frozen
     public enum SourceType: String, Codable {
         case api
+        case gitRepo
         case git
         case local
+        case published
     }
 
     public struct SourceData: Codable, Equatable {
